@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f0ff, #fdfcff);
+    color: #333;
+}
+
+h1 {
+    color: #3f51b5;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #5c6bc0;
+    margin-top: 40px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.dot::before {
+    content: "•";
+    font-size: 22px;
+    color: #3f51b5;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+p.dot {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.line {
+    border: none;
+    height: 3px;
+    width: 100%;
+    margin: 25px 0;
+    background: linear-gradient(to right, #3f51b5, #9fa8da, #3f51b5);
+    border-radius: 2px;
+}
+
+.moods {
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.mood-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+p a {
+    color: #42a5f5;
+    text-decoration: none;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
